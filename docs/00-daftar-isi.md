@@ -14,9 +14,9 @@
 3. [Parameter TABRANIJ](03-parameter-tabranij.md)  
 
 ### Bagian II — Membaca Grafik
-4. [Membaca Candle dengan GT](04-membaca-candle.md)  
+4. [Membaca Kotak dengan GT](04-membaca-kotak.md)  
 5. [Bias, Arah, dan Struktur](05-bias-arah-struktur.md)  
-6. [Multi-Candle & Timeframe](06-multi-candle-timeframe.md)  
+6. [Multi-Kotak & Timeframe](06-multi-kotak-timeframe.md)  
 
 ### Bagian III — Eksekusi
 7. [Setup Entry & Exit](07-entry-exit.md)  
