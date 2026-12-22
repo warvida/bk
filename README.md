@@ -62,7 +62,7 @@ TABRANIJ adalah sistem kode visual untuk membaca anatomi satu lilin harga secara
 **[Tabranij Pro Visualizer](tools/tabranij-visualizer/)**  
 File HTML tunggal yang stabil. Buka langsung di browser.
 
-Lab 3D terkait: [surgabot.github.io/tabranij](https://surgabot.github.io/tabranij/)
+Lab 3D terkait: [warvida.github.io/tabranij](https://warvida.github.io/tabranij/)
 
 ---
 
@@ -79,9 +79,9 @@ Lab 3D terkait: [surgabot.github.io/tabranij](https://surgabot.github.io/tabrani
 
 ## Repo terkait
 
-- [surgabot/tabranij](https://github.com/surgabot/tabranij) — Lab kristal 3D anatomi lilin harga
-- [surgabot/grafiktabranij](https://github.com/surgabot/grafiktabranij) — Indikator MQL5 + token
+- [warvida/tabranij](https://github.com/warvida/tabranij) — Lab kristal 3D anatomi lilin harga
+- [warvida/grafiktabranij](https://github.com/warvida/grafiktabranij) — Indikator MQL5 + token
 
 ---
 
-*Surga Bot · Metode GT · TABRANIJ*
+*Warvida · Metode GT · TABRANIJ*
